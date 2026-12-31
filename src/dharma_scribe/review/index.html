@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>法音录 · 核听台</title><link rel="stylesheet" href="/desk.css"><script defer src="/desk.js"></script></head>
+<body><header><div class="brand"><svg viewBox="0 0 36 36" width="32" height="32" aria-hidden="true"><path d="M2 18Q10 18 14 27Q19 12 34 6M3 11Q14 15 14 27M6 25Q15 35 30 19" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>法音录</div>
+<span id="mode"></span><strong id="title"></strong><button id="export">导出 CSV 与备份</button></header>
+<div class="layout">
+<aside><div class="filters"><h2>核听进度</h2><div id="count"></div><progress id="meter" value="0" max="1"></progress>
+<input type="search" id="query" aria-label="查找片段" placeholder="输入讲次或片段编号">
+<div class="row"><select id="filter" aria-label="状态"><option value="all">全部状态</option><option value="todo">未完成</option><option value="draft">有草稿</option><option value="flag">存疑复评</option><option value="done">已提交</option></select>
+<select id="tier" aria-label="级别"><option value="">所有级别</option><option value="editorial">预校勘待裁定</option><option value="citation">引语与称谓核查</option><option value="focus">重点待核</option><option value="queued">入队片段</option><option value="sample">一致段抽查</option><option>P0</option><option>P1</option><option>P2</option><option>P3</option></select></div>
+<small id="matches"></small></div><nav id="list" aria-label="片段"></nav><div class="pager"><button id="back">上页</button><span id="page"></span><button id="more">下页</button></div></aside>
+<main>
+<div id="notice" role="status"></div>
+<section class="player"><div class="row"><h1 id="uid">选择片段</h1><span id="times"></span><button id="prev">上一段</button><button id="next">下一段</button></div>
+<div class="row"><audio id="audio" controls preload="metadata"></audio>
+<button id="minus">−3 秒</button><button id="plus">+3 秒</button>
+<select id="speed" aria-label="播放速度"><option>0.75</option><option selected>1</option><option>1.25</option><option>1.5</option><option>1.75</option><option>2</option></select><label><input type="checkbox" id="loop"> 循环</label></div>
+<small>Alt + K 播放或暂停　 Alt + J / L 前后 3 秒　 Alt + ← / → 切换片段</small></section>
+<div id="locked">独立盲听 · 提交后显示候选稿</div>
+<section id="compare" hidden><div class="row"><h2>候选稿对读</h2><label><input id="raw" type="checkbox"> 查看原文</label></div>
+<p id="tags"></p><div id="cards"></div>
+<details id="evidence" hidden><summary>预校勘建议与候选出处</summary><div id="advice"></div></details>
+<details id="support"><summary>参考资料与前后文</summary><div id="refs"></div></details></section>
+<section id="edit"><div class="row"><h2>核听记录</h2><span id="state"></span><select id="kind" aria-label="分类"><option>普通话讲解</option><option>普通话禅修指导</option><option>普通话颂词、教证</option><option>汉藏混合</option><option>藏语念诵</option><option>静默</option><option>非语音环境声</option><option>其他非正文</option></select>
+<input id="who" placeholder="核听人（可选）" aria-label="核听人"></div>
+<textarea id="text" rows="5" aria-label="核听稿" placeholder="按原音记录，保留需要核实的词句"></textarea>
+<textarea id="memo" rows="2" placeholder="备注、存疑位置或复评依据" aria-label="备注"></textarea>
+<div class="row"><label class="flag"><input type="checkbox" id="flag"> 存疑</label>
+<button id="discard">放弃草稿</button><button id="draft">存草稿</button>
+<button id="save">提交</button><button class="primary" id="advance">提交并下一段</button></div>
+<small>Ctrl + S 存草稿　 Ctrl + Enter 提交并下一段　 修改不覆盖旧版本</small>
+<details><summary>本台保存历史</summary><div id="history"></div></details></section>
+</main></div></body></html>

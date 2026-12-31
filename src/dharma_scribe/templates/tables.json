@@ -1,0 +1,7 @@
+{
+  "global": "term,status,aliases,source,paragraph",
+  "local": "lesson,term,status,aliases,source,unit,paragraph",
+  "outline": "id,parent,title,path",
+  "verses": "id,text,section,paragraph,page,pdf_page",
+  "links": "lesson,unit"
+}

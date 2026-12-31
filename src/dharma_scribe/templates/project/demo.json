@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "course_id": "",
+  "title": "虚构小课 · 听雨",
+  "languages": ["zh"],
+  "tracks": ["talk"],
+  "lessons": [
+    {"id": "L01", "title": "窗台上的雨滴", "tracks": ["talk"]},
+    {"id": "L02", "title": "雨停以后", "tracks": ["talk"]}
+  ],
+  "profiles": {}
+}

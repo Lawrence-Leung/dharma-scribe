@@ -1,0 +1,22 @@
+{
+  "blank": {
+    "tracks": []
+  },
+  "single": {
+    "tracks": [
+      "talk"
+    ]
+  },
+  "paired": {
+    "tracks": [
+      "course",
+      "meditation"
+    ],
+    "editorial": {
+      "verse_lines": true
+    },
+    "audio": {
+      "clips": true
+    }
+  }
+}

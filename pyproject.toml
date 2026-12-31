@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dharma-scribe"
+version = "1.0.0rc1"
+description = "法音录 | Local-first course workspace tools"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+audio = ["numpy>=1.24"]
+asr = ["funasr==1.4.29", "torch==2.9.1", "torchaudio==2.9.1", "numpy", "soundfile", "transformers==4.57.6"]
+publishing = ["reportlab>=4", "pypdf>=5"]
+
+[project.scripts]
+dharma-scribe = "dharma_scribe.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+dharma_scribe = ["templates/project/*.json","templates/*.json","profiles/*.json","skills/*/SKILL.md"]
+"dharma_scribe.asr" = ["registry.json"]
+"dharma_scribe.review" = ["*.html","*.css","*.js"]

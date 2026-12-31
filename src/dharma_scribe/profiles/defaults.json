@@ -1,0 +1,47 @@
+{
+  "audio": {
+    "target": 17,
+    "overlap": 0,
+    "clips": false
+  },
+  "asr": {
+    "profile": "triple",
+    "device": "cpu"
+  },
+  "review": {
+    "desk": "main",
+    "mode": "compare",
+    "port": 8765
+  },
+  "editorial": {
+    "punctuation": true,
+    "repetition": false,
+    "fillers": [],
+    "addresses": {},
+    "pause": "〔停顿〕",
+    "chant": "〔藏语念诵〕",
+    "verse_lines": false,
+    "join": 180,
+    "profile": null,
+    "headings": {
+      "talk": "课程讲授",
+      "course": "课程辅导",
+      "meditation": "禅修指导"
+    }
+  },
+  "publishing": {
+    "title": "",
+    "author": "",
+    "notice": "仅供内部学习，未经讲授者审定。",
+    "edition": "",
+    "preface": [],
+    "practice_preface": [],
+    "headings": {
+      "talk": "课程讲授",
+      "course": "课程辅导",
+      "meditation": "禅修指导"
+    },
+    "meditation_track": "meditation",
+    "profiles": {}
+  }
+}
